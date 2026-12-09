@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASCII Christmas</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="stage">
+        <canvas id="canvas" width="1920" height="1080"></canvas>
+      </section>
+      <nav class="bar">
+        <h1>ascii<span>christmas</span></h1>
+        <select id="format" aria-label="Format">
+          <option value="1920x1080">16:9 laptop</option>
+          <option value="1080x1920">9:16 phone</option>
+        </select>
+        <input id="link" type="text" value="" placeholder="QR link (default: your repo)" aria-label="QR link" spellcheck="false" />
+        <input id="name" type="text" value="" placeholder="name (optional)" maxlength="14" aria-label="Name" spellcheck="false" />
+        <select id="palette" aria-label="Palette">
+          <option value="classic">Classic</option>
+          <option value="frost">Frost</option>
+          <option value="candy">Candy</option>
+          <option value="gold">Warm gold</option>
+        </select>
+        <label class="check"><input id="intro" type="checkbox" /> intro</label>
+        <label class="check"><input id="auto" type="checkbox" /> auto-build</label>
+        <button id="snap">Snap (space)</button>
+        <button id="qr">QR code (Q)</button>
+        <button id="mic">Snap mic: off (M)</button>
+        <button id="replay">Replay (R)</button>
+        <button id="fullscreen">Full screen (F)</button>
+        <button id="record" class="accent">Record video</button>
+        <span id="status" class="status"></span>
+      </nav>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

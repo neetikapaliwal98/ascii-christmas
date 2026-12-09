@@ -1,0 +1,27 @@
+{
+  "name": "ascii-christmas",
+  "version": "1.0.0",
+  "description": "A 3D Christmas tree printed in ASCII characters. Snap your fingers to build it.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "export": "node scripts/export.mjs"
+  },
+  "keywords": [
+    "creative-coding",
+    "canvas",
+    "ascii-art",
+    "christmas",
+    "generative-art"
+  ],
+  "author": "Nikki (@nikkilogsoff)",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}

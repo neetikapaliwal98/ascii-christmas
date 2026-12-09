@@ -1,0 +1,82 @@
+:root {
+  --bg: #070914;
+  --panel: #101326;
+  --text: #f3eee2;
+  --muted: #8f93ad;
+  --accent: #ffd27a;
+  --border: #272b45;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-monospace, "JetBrains Mono", "Fira Code", Menlo, monospace;
+}
+
+.app { display: flex; flex-direction: column; height: 100vh; }
+
+.stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+canvas {
+  touch-action: none;
+  cursor: grab;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+
+h1 { margin: 0 8px 0 0; font-size: 17px; }
+h1 span { color: var(--accent); }
+
+input, select, button {
+  font: inherit;
+  color: var(--text);
+  background: #191d35;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+#name { width: 16ch; text-transform: uppercase; }
+#link { width: 26ch; }
+.check { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.check input { accent-color: var(--accent); }
+
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button.accent { background: var(--accent); color: #241703; border-color: var(--accent); font-weight: 700; }
+.status { color: var(--accent); }
+
+/* Full screen shows only the canvas, so the control bar is hidden. */
+canvas:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 0;
+  box-shadow: none;
+  background: #070914;
+}
